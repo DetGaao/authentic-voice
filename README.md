@@ -22,6 +22,31 @@ Or project-level:
 npx skills add DetGaao/authentic-voice
 ```
 
+## Before and after
+
+**Vocabulary cleanup:**
+
+| Before (default AI) | After (with authentic-voice) |
+|---|---|
+| "Let's delve into the intricacies of the authentication system." | "Here's how the auth system works." |
+| "The platform boasts a vibrant ecosystem, showcasing innovative solutions." | "The platform has 200+ plugins and an active developer community." |
+| "This stands as a testament to the team's meticulous commitment to quality." | "The team caught it because they test every release against production data." |
+
+**Structural pattern fixes:**
+
+| Before (default AI) | After (with authentic-voice) |
+|---|---|
+| "It's not just a tool — it's a partner in your creative journey." | "It handles the repetitive parts so you can focus on the interesting ones." |
+| "The system is fast, reliable, and scalable." | "The system handles 50K concurrent users without breaking a sweat." |
+| "The team shipped the feature, showcasing their dedication to user satisfaction." | "The team shipped the feature on Thursday." |
+| "It could potentially be argued that this approach might represent a viable solution." | "This approach works. Here's why." |
+
+**Email tone:**
+
+| Before (default AI) | After (with authentic-voice) |
+|---|---|
+| "I hope this email finds you well. I wanted to reach out regarding the upcoming deadline. Please don't hesitate to reach out if you have any questions." | "The deadline is Friday. Let me know if that's a problem." |
+
 ## What's inside
 
 | Section | What it covers |
@@ -63,7 +88,7 @@ Works with any agent that supports the [Agent Skills](https://agentskills.io) fo
 
 ## Contributing
 
-Found a pattern that should be banned? A context that needs its own rules? Open an issue or PR.
+Found a pattern that should be banned? A context that needs its own rules? Open an issue or PR. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and issue templates.
 
 ## License
 
